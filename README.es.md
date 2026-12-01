@@ -69,7 +69,7 @@ Cobertura: solo lee pantallas en HTML, JSX, TSX, Vue, Svelte, Astro y MDX. Si no
 | `kit/medir_pastas.py` | Total de varios proyectos, sin nombres |
 | `kit/PEDIDOS.md` | Solicitudes listas para la IA |
 | `kit/bibliotecas.json` | Bibliotecas revisadas, con sitio web y licencia |
-| `kit/skill/ui-sem-cara-de-ia/` | Skill para Claude Code: cópiala a `.claude/skills/` |
+| `kit/skill/arckhe-ui-sem-cara-de-ia/` | Skill para Claude Code: cópiala a `.claude/skills/` |
 | `exemplo/antes`, `exemplo/depois` | El mismo formulario, con y sin los problemas |
 | `FATOS.md` | Fuentes y mediciones |
 

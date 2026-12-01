@@ -148,7 +148,7 @@ confere("um app nêo silencia o outro", regras({
     "apps/b/package.json": PKG("react"), "apps/b/x.tsx": TOAST}), ["toast-a-mao"])
 confere("dependência da raiz vale para todos", regras({"package.json": PKG("sonner"), "apps/b/x.tsx": TOAST}), [])
 confere("cópia do kit dentro do projeto", regras({
-    "ui-sem-cara-de-ia/kit/checar_ui.py": "", "ui-sem-cara-de-ia/exemplo/x.tsx": TOAST, "b.tsx": "<b />"}), [])
+    "arckhe-ui-sem-cara-de-ia/kit/checar_ui.py": "", "arckhe-ui-sem-cara-de-ia/exemplo/x.tsx": TOAST, "b.tsx": "<b />"}), [])
 
 # Pastas e linha de comando
 confere("node_modules ignorado", regras({"node_modules/x/a.tsx": TOAST, "dist/a.tsx": TOAST}), [])

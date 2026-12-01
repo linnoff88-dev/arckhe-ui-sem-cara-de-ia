@@ -69,7 +69,7 @@ Coverage: it reads screens in HTML, JSX, TSX, Vue, Svelte, Astro, and MDX only. 
 | `kit/medir_pastas.py` | Total across several projects, without names |
 | `kit/PEDIDOS.md` | Ready-to-use requests for AI |
 | `kit/bibliotecas.json` | Reviewed libraries, with websites and licenses |
-| `kit/skill/ui-sem-cara-de-ia/` | Skill for Claude Code: copy it to `.claude/skills/` |
+| `kit/skill/arckhe-ui-sem-cara-de-ia/` | Skill for Claude Code: copy it to `.claude/skills/` |
 | `exemplo/antes`, `exemplo/depois` | The same form with and without the problems |
 | `FATOS.md` | Sources and measurements |
 

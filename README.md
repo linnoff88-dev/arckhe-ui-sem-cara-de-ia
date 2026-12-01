@@ -1,8 +1,8 @@
 ï»¿# UI sem cara de IA
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -75,7 +75,7 @@ Cobertura: ele sêÂ³ lêÂª telas em HTML, JSX, TSX, Vue, Svelte, Astro e
 | `kit/medir_pastas.py` | Total de vêÂ¡rios projetos, sem nomes |
 | `kit/PEDIDOS.md` | Pedidos prontos para a IA |
 | `kit/bibliotecas.json` | Bibliotecas conferidas, com site e licenêÂ§a |
-| `kit/skill/ui-sem-cara-de-ia/` | Skill para Claude Code: copie para `.claude/skills/` |
+| `kit/skill/arckhe-ui-sem-cara-de-ia/` | Skill para Claude Code: copie para `.claude/skills/` |
 | `exemplo/antes`, `exemplo/depois` | Mesmo cadastro, com e sem os problemas |
 | `FATOS.md` | Fontes e mediêÂ§êÂµes |
 
@@ -104,6 +104,6 @@ GrêÂ¡tis no [ARCKHÉ AI](https://ARCKHÉ AI).
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
