@@ -93,4 +93,4 @@ Coverage: it reads screens in HTML, JSX, TSX, Vue, Svelte, Astro, and MDX only. 
 
 MIT for the code and text in this toolkit. The libraries mentioned have their own licenses, listed in `kit/bibliotecas.json`. This toolkit is independent and has no connection to them.
 
-Free at [ARCKHÉ AI](https://ARCKHÉ AI).
+Free at [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/).

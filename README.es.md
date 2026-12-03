@@ -93,4 +93,4 @@ Cobertura: solo lee pantallas en HTML, JSX, TSX, Vue, Svelte, Astro y MDX. Si no
 
 MIT para el código y los textos de este kit. Las bibliotecas mencionadas tienen sus propias licencias, listadas en `kit/bibliotecas.json`. Este kit es independiente y no tiene relación con ellas.
 
-Gratis en [ARCKHÉ AI](https://ARCKHÉ AI).
+Gratis en [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/).
