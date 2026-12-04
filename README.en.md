@@ -1,6 +1,6 @@
 # UI Without the AI Look
 
-[![UI Without the AI Look](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ui-sem-cara-de-ia/guia/en/)
+[![UI Without the AI Look](https://linnoff88-dev.github.io/arckhe-ui-sem-cara-de-ia/guia/)](https://linnoff88-dev.github.io/arckhe-ui-sem-cara-de-ia/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -87,7 +87,7 @@ Coverage: it reads screens in HTML, JSX, TSX, Vue, Svelte, Astro, and MDX only. 
 
 ## See also
 
-[AI Design Kit](https://github.com/linnoff88-dev/kit-design-ia): skills for setting the visual direction. This toolkit checks the result in the code.
+[AI Design Kit](https://github.com/linnoff88-dev/arckhe-kit-design-ia): skills for setting the visual direction. This toolkit checks the result in the code.
 
 ## License
 

@@ -87,7 +87,7 @@ Cobertura: ele só lê telas em HTML, JSX, TSX, Vue, Svelte, Astro e MDX. Sem ne
 
 ## Veja também
 
-[Kit Design com IA](https://github.com/linnoff88-dev/kit-design-ia): skills para definir a direção visual. Este kit confere o resultado no código.
+[Kit Design com IA](https://github.com/linnoff88-dev/arckhe-kit-design-ia): skills para definir a direção visual. Este kit confere o resultado no código.
 
 ## Licença
 
