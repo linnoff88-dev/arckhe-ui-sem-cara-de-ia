@@ -93,4 +93,4 @@ Cobertura: ele só lê telas em HTML, JSX, TSX, Vue, Svelte, Astro e MDX. Sem ne
 
 MIT para o código e os textos deste kit. As bibliotecas citadas têm licenças próprias, listadas em `kit/bibliotecas.json`. Este kit é independente e não tem vínculo com elas.
 
-Grátis no [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ui-sem-cara-de-ia).
+Grátis no [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ui-sem-cara-de-ia/).
